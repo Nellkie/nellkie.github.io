@@ -376,6 +376,33 @@ footer {
   opacity: 0.45;
 }
 
+/* Данные фирмы и споры потребителей (письмо VVTAT 4E-3615, 03.12.2026) */
+.footer-legal {
+  max-width: 900px;
+  margin-bottom: 24px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: rgba(247, 243, 234, 0.9);
+}
+
+.footer-legal p + p {
+  margin-top: 10px;
+}
+
+.footer-legal a {
+  color: var(--bg-cream);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  /* запас снизу, чтобы кнопка «Konsultacija» не закрывала текст внизу */
+  footer {
+    padding-bottom: 110px;
+  }
+}
+
 /* TEAM CARDS */
 .team-card {
   background-color: var(--bg-white);
