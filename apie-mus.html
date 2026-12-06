@@ -6,15 +6,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Apie mus – Vet Pelėda</title>
+  <meta name="description" content="Vet Pelėda – klinika, kurioje susijungia ilgametė patirtis, profesionalumas ir jaukumas, primenantis namus." />
+  <link rel="canonical" href="https://vetpeleda.lt/apie-mus.html" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Значки Phosphor 2.1.2, только обычное начертание; integrity не даст подменить файл (06.12.2026) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" /></noscript>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+<a class="skip-link" href="#main">Pereiti prie turinio</a>
 
 <nav>
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo">Vet Pelėda</a>
+    <a href="index.html" class="nav-logo" translate="no"><img src="img/peleda-logo.svg" alt="" width="36" height="36" class="nav-logo__mark">Vet Pelėda</a>
     <button class="nav-toggle" aria-label="Meniu">
       <span></span><span></span><span></span>
     </button>
@@ -34,6 +39,8 @@
   </div>
 </nav>
 
+<main id="main">
+
 <section>
   <div class="container">
     <div class="label">Mūsų istorija</div>
@@ -42,7 +49,7 @@
     
     <!-- Картинка команды -->
     <div style="margin: 60px 0; width: 100%;">
-      <img src="./photo_2026-08-03_14-27-48.jpg" alt="Vet Pelėda komanda" style="width: 100%; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); display: block;">
+      <img src="img/komanda-1200.webp" srcset="img/komanda-800.webp 800w, img/komanda-1200.webp 1200w, img/komanda-2000.webp 2000w" sizes="(max-width: 1200px) calc(100vw - 80px), 1120px" width="2000" height="1334" fetchpriority="high" alt="Vet Pelėda komanda" style="width: 100%; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); display: block;">
     </div>
     
     <!-- Сетка с выравниванием по верхнему краю -->
@@ -60,18 +67,38 @@
         </ul>
       </div>
     </div>
+
+    <!-- Фото клиники (фотосессия, 06.12.2026) -->
+    <h2 class="section-title" style="margin: 100px 0 16px;">Mūsų klinika</h2>
+    <p class="subtitle" style="margin-bottom: 40px;">Moderni įranga ir jauki, rami aplinka – kad vizitas būtų lengvesnis ir jums, ir jūsų augintiniui.</p>
+    <div class="grid-3">
+      <figure class="photo-card">
+        <img class="photo-4x3" src="img/klinikos-pastatas-800.webp" srcset="img/klinikos-pastatas-400.webp 400w, img/klinikos-pastatas-600.webp 600w, img/klinikos-pastatas-800.webp 800w, img/klinikos-pastatas-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 347px" width="800" height="533" loading="lazy" alt="Klinikos pastatas Juodšiliuose">
+        <figcaption><strong>Klinika Juodšiliuose</strong><span>A. Mickevičiaus g. 41. Dirbame pirmadieniais–penktadieniais, <span style="white-space: nowrap;">8:30–18:00</span>.</span></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img class="photo-4x3" src="img/lazerio-procedura-800.webp" srcset="img/lazerio-procedura-400.webp 400w, img/lazerio-procedura-600.webp 600w, img/lazerio-procedura-800.webp 800w, img/lazerio-procedura-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 347px" width="800" height="600" loading="lazy" alt="Lazerio procedūra: šuo su apsauginiais akiniais">
+        <figcaption><strong>Lazerio procedūros</strong><span>Saugumas pirmiausia: net keturkojis pacientas dėvi apsauginius akinius.</span></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img class="photo-4x3" src="img/gydytoja-su-pudeliu-800.webp" srcset="img/gydytoja-su-pudeliu-400.webp 400w, img/gydytoja-su-pudeliu-600.webp 600w, img/gydytoja-su-pudeliu-800.webp 800w, img/gydytoja-su-pudeliu-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 347px" width="800" height="600" loading="lazy" alt="Gydytoja su baltu pudeliu">
+        <figcaption><strong>Rami aplinka</strong><span>Kiekvienas vizitas pritaikytas jūsų gyvūno poreikiams.</span></figcaption>
+      </figure>
+    </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 16px;">Vet Pelėda</div>
-        <p style="opacity: 0.6; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
+        <div class="footer-brand" translate="no"><img src="img/peleda-logo.svg" alt="" width="44" height="44" loading="lazy">Vet Pelėda</div>
+        <p style="opacity: 0.85; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
       </div>
       <div class="footer-col">
-        <h4>Navigacija</h4>
+        <h2>Navigacija</h2>
         <ul>
           <li><a href="apie-mus.html">Apie mus</a></li>
           <li><a href="paslaugos.html">Paslaugos</a></li>
@@ -79,7 +106,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Kontaktai</h4>
+        <h2>Kontaktai</h2>
         <ul>
           <li><a href="tel:+37060798800">+370 607 98800</a></li>
           <li>A. Mickevičiaus g. 41</li>
@@ -88,10 +115,11 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Veterinarijos klinikos „Vet Pelėda“ paslaugas teikia <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
+      <p>Veterinarijos paslaugas teikia <strong>Natalja Komarovskaja</strong> pagal individualios veiklos pažymą Nr.&nbsp;42484, veiklos adresas: A.&nbsp;Mickevičiaus g.&nbsp;41, Juodšiliai, 14103 Vilniaus r., tel.&nbsp;<a href="tel:+37060798800" style="white-space: nowrap;">+370 607 98800</a>.</p>
+      <p>Naminių gyvūnų pašarus parduoda <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
       <p><strong>Vartotojų ginčų sprendimas.</strong> Ginčai dėl sutarties netinkamo vykdymo ar nevykdymo ne teisme nagrinėjami Lietuvos Respublikos vartotojų teisių apsaugos įstatymo nustatyta tvarka Valstybinėje vartotojų teisių apsaugos tarnyboje, adresu A.&nbsp;Goštauto g.&nbsp;12, 01108&nbsp;Vilnius, el.&nbsp;p.&nbsp;<a href="mailto:tarnyba@vvtat.lt">tarnyba@vvtat.lt</a>, tel.&nbsp;<a href="tel:+37052626760" style="white-space: nowrap;">+370 5 262 6760</a>, interneto svetainė <a href="https://vvtat.lrv.lt" target="_blank" rel="noopener noreferrer">https://vvtat.lrv.lt</a>.</p>
     </div>
-    <div class="footer-bottom">© 2026 UAB Vetpeleda. Visos teisės saugomos.</div>
+    <div class="footer-bottom">© 2026 <span translate="no">Vet Pelėda</span>. Visos teisės saugomos.</div>
   </div>
 </footer>
 <!-- МОДАЛЬНЫЙ ВИДЖЕТ КОНСУЛЬТАЦИЙ -->

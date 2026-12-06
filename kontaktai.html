@@ -6,15 +6,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kontaktai – Vet Pelėda</title>
+  <meta name="description" content="Vet Pelėda: A. Mickevičiaus g. 41, Juodšiliai. Tel. +370 607 98800. Darbo laikas: pirmadienis–penktadienis 8:30–18:00." />
+  <link rel="canonical" href="https://vetpeleda.lt/kontaktai.html" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Значки Phosphor 2.1.2, только обычное начертание; integrity не даст подменить файл (06.12.2026) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" /></noscript>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+<a class="skip-link" href="#main">Pereiti prie turinio</a>
 
 <nav>
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo">Vet Pelėda</a>
+    <a href="index.html" class="nav-logo" translate="no"><img src="img/peleda-logo.svg" alt="" width="36" height="36" class="nav-logo__mark">Vet Pelėda</a>
     <button class="nav-toggle" aria-label="Meniu">
       <span></span><span></span><span></span>
     </button>
@@ -34,6 +39,8 @@
   </div>
 </nav>
 
+<main id="main">
+
 <section>
   <div class="container grid-2" style="align-items: start;">
     <div>
@@ -41,17 +48,18 @@
       <p class="subtitle">Kilus klausimams dėl augintinio sveikatos, drąsiai skambinkite arba atvykite į mūsų kliniką.</p>
       
       <div style="margin-top: 40px;">
-        <h3 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 8px;">Telefonas</h3>
+        <h2 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 8px;">Telefonas</h2>
         <a href="tel:+37060798800" style="font-size: 1.5rem; color: var(--accent-sage); font-weight: 500;">+370 607 98800</a>
         
-        <h3 style="font-family: var(--font-head); font-size: 2rem; margin: 40px 0 8px;">Adresas</h3>
+        <h2 style="font-family: var(--font-head); font-size: 2rem; margin: 40px 0 8px;">Adresas</h2>
         <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.5;">A. Mickevičiaus g. 41,<br>Juodšiliai, 14103 Vilniaus r.</p>
         
-        <h3 style="font-family: var(--font-head); font-size: 2rem; margin: 40px 0 8px;">Darbo laikas</h3>
+        <h2 style="font-family: var(--font-head); font-size: 2rem; margin: 40px 0 8px;">Darbo laikas</h2>
         <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.5;">Pirmadienis – Penktadienis:<br>8:30 – 18:00</p>
 
-        <h3 style="font-family: var(--font-head); font-size: 2rem; margin: 40px 0 8px;">Rekvizitai</h3>
-        <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.5;">UAB Vetpeleda<br>Įmonės kodas 307533018<br>Buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span></p>
+        <h2 style="font-family: var(--font-head); font-size: 2rem; margin: 40px 0 8px;">Rekvizitai</h2>
+        <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.5;"><strong style="color: var(--text-main); font-weight: 500;">Veterinarijos paslaugos</strong><br>Natalja Komarovskaja<br>Individualios veiklos pažyma Nr.&nbsp;42484</p>
+        <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.5; margin-top: 16px;"><strong style="color: var(--text-main); font-weight: 500;">Pašarų prekyba</strong><br>UAB Vetpeleda<br>Įmonės kodas 307533018<br>Buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span></p>
       </div>
     </div>
     
@@ -67,19 +75,23 @@
           loading="lazy"
         ></iframe>
       </div>
+      <!-- Фото у входа: так клинику легко узнать (фотосессия, 06.12.2026) -->
+      <img src="img/adresas-1000.webp" srcset="img/adresas-600.webp 600w, img/adresas-1000.webp 1000w" sizes="(max-width: 900px) calc(100vw - 80px), 520px" width="1000" height="800" loading="lazy" alt="Pelėdos skulptūra ir adreso lentelė „A. Mickevičiaus g. 41“ prie klinikos" style="width: 100%; margin-top: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
     </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 16px;">Vet Pelėda</div>
-        <p style="opacity: 0.6; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
+        <div class="footer-brand" translate="no"><img src="img/peleda-logo.svg" alt="" width="44" height="44" loading="lazy">Vet Pelėda</div>
+        <p style="opacity: 0.85; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
       </div>
       <div class="footer-col">
-        <h4>Navigacija</h4>
+        <h2>Navigacija</h2>
         <ul>
           <li><a href="apie-mus.html">Apie mus</a></li>
           <li><a href="paslaugos.html">Paslaugos</a></li>
@@ -87,7 +99,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Kontaktai</h4>
+        <h2>Kontaktai</h2>
         <ul>
           <li><a href="tel:+37060798800">+370 607 98800</a></li>
           <li>A. Mickevičiaus g. 41</li>
@@ -96,10 +108,11 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Veterinarijos klinikos „Vet Pelėda“ paslaugas teikia <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
+      <p>Veterinarijos paslaugas teikia <strong>Natalja Komarovskaja</strong> pagal individualios veiklos pažymą Nr.&nbsp;42484, veiklos adresas: A.&nbsp;Mickevičiaus g.&nbsp;41, Juodšiliai, 14103 Vilniaus r., tel.&nbsp;<a href="tel:+37060798800" style="white-space: nowrap;">+370 607 98800</a>.</p>
+      <p>Naminių gyvūnų pašarus parduoda <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
       <p><strong>Vartotojų ginčų sprendimas.</strong> Ginčai dėl sutarties netinkamo vykdymo ar nevykdymo ne teisme nagrinėjami Lietuvos Respublikos vartotojų teisių apsaugos įstatymo nustatyta tvarka Valstybinėje vartotojų teisių apsaugos tarnyboje, adresu A.&nbsp;Goštauto g.&nbsp;12, 01108&nbsp;Vilnius, el.&nbsp;p.&nbsp;<a href="mailto:tarnyba@vvtat.lt">tarnyba@vvtat.lt</a>, tel.&nbsp;<a href="tel:+37052626760" style="white-space: nowrap;">+370 5 262 6760</a>, interneto svetainė <a href="https://vvtat.lrv.lt" target="_blank" rel="noopener noreferrer">https://vvtat.lrv.lt</a>.</p>
     </div>
-    <div class="footer-bottom">© 2026 UAB Vetpeleda. Visos teisės saugomos.</div>
+    <div class="footer-bottom">© 2026 <span translate="no">Vet Pelėda</span>. Visos teisės saugomos.</div>
   </div>
 </footer>
 <!-- МОДАЛЬНЫЙ ВИДЖЕТ КОНСУЛЬТАЦИЙ -->

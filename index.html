@@ -5,18 +5,197 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vet Pelėda – Pagrindinis</title>
+  <title>Vet Pelėda – veterinarijos klinika Juodšiliuose</title>
+  <meta name="description" content="Veterinarijos klinika Vet Pelėda Juodšiliuose: aukščiausio lygio medicininė priežiūra, moderni diagnostika ir rami aplinka be streso. Tel. +370 607 98800." />
+  <link rel="canonical" href="https://vetpeleda.lt/" />
+  <!-- Картинка и текст для ссылки в Messenger/Facebook (06.12.2026) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vetpeleda.lt/" />
+  <meta property="og:title" content="Vet Pelėda – veterinarijos klinika Juodšiliuose" />
+  <meta property="og:description" content="Aukščiausio lygio medicininė priežiūra, moderni diagnostika ir rami aplinka be streso." />
+  <meta property="og:image" content="https://vetpeleda.lt/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Значки Phosphor 2.1.2, только обычное начертание; integrity не даст подменить файл (06.12.2026) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" /></noscript>
   <link rel="stylesheet" href="style.css" />
+  <!-- Карточка клиники для Google: те же данные, что на странице Kontaktai (06.12.2026) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["VeterinaryCare", "LocalBusiness"],
+    "@id": "https://vetpeleda.lt/#klinika",
+    "name": "Vet Pelėda",
+    "url": "https://vetpeleda.lt/",
+    "image": "https://vetpeleda.lt/img/share.jpg",
+    "telephone": "+37060798800",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "A. Mickevičiaus g. 41",
+      "addressLocality": "Juodšiliai",
+      "postalCode": "14103",
+      "addressRegion": "Vilniaus r.",
+      "addressCountry": "LT"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:30",
+      "closes": "18:00"
+    }]
+  }
+  </script>
+  <!-- Новые блоки главной (06.12.2026) -->
+  <style>
+    .home-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; align-items: center; }
+    .home-split .section-title { margin-bottom: 20px; }
+    .home-lead { font-size: 1.15rem; font-weight: 300; line-height: 1.6; color: var(--text-muted); max-width: 560px; margin-bottom: 32px; }
+    .home-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; margin-bottom: 48px; }
+    .home-head .section-title { margin-bottom: 0; }
+    .home-head .home-lead { margin: 14px 0 0; }
+    .home-split .section-title, .home-head .section-title, .home-price-card h3, .home-doc h3 { text-wrap: balance; }
+
+    /* о клинике: три фото и ценности */
+    .home-about { background-color: var(--bg-cream); }
+    .home-collage { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 16px; aspect-ratio: 5 / 4; }
+    .home-collage img { width: 100%; height: 100%; min-height: 0; object-fit: cover; box-shadow: 0 10px 30px rgba(42, 29, 20, 0.08); }
+    .home-collage__tall { grid-row: 1 / 3; object-position: 28% 50%; }
+    .home-values { display: grid; gap: 20px; margin-bottom: 36px; }
+    .home-values li { display: flex; align-items: flex-start; gap: 16px; }
+    .home-values i {
+      flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+      background-color: var(--bg-white); border: 1px solid var(--border-color); color: var(--accent-sage); font-size: 1.35rem;
+    }
+    .home-values strong { display: block; font-weight: 600; }
+    .home-values span { color: var(--text-muted); }
+
+    /* цены: поиск и четыре группы */
+    .home-prices { background-color: var(--bg-white); }
+    .home-search { position: relative; display: flex; align-items: center; width: min(420px, 100%); }
+    .home-search > i { position: absolute; left: 18px; font-size: 1.2rem; color: var(--text-muted); pointer-events: none; }
+    .home-search input {
+      flex: 1; min-width: 0; height: 54px; padding: 0 112px 0 48px;
+      font: inherit; font-size: 1rem; color: var(--text-main);
+      background-color: var(--bg-cream); border: 1px solid var(--border-color); border-radius: 999px;
+      -webkit-appearance: none; appearance: none;
+    }
+    .home-search input::placeholder { color: var(--text-muted); opacity: 1; }
+    .home-search input::-webkit-search-cancel-button { display: none; }
+    .home-search input:focus-visible { outline: 2px solid var(--accent-sage); outline-offset: 2px; border-color: var(--accent-sage); }
+    .home-search button {
+      position: absolute; right: 6px; height: 42px; padding: 0 20px; border: none; border-radius: 999px;
+      background-color: var(--bg-warm); color: var(--bg-cream); font: inherit; font-size: 0.95rem; font-weight: 500; cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    .home-search button:hover { background-color: var(--text-main); }
+    .home-search button:focus-visible { outline: 2px solid var(--accent-sage); outline-offset: 2px; }
+    .home-prices__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+    .home-price-card {
+      position: relative; display: flex; flex-direction: column; padding: 28px 24px 24px;
+      background-color: var(--bg-cream); border: 1px solid var(--border-color); border-radius: 14px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .home-price-card:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(42, 29, 20, 0.08); }
+    .home-price-card__head i {
+      width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 18px;
+      background-color: var(--bg-white); color: var(--accent-sage); font-size: 1.35rem;
+    }
+    .home-price-card h3 { font-family: var(--font-head); font-size: 1.6rem; line-height: 1.15; margin-bottom: 14px; }
+    .home-price-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+    /* рамка фокуса вокруг всей карточки и только при работе с клавиатуры */
+    .home-price-card h3 a:focus-visible { outline: none; }
+    .home-price-card h3 a:focus-visible::after { outline: 2px solid var(--accent-sage); outline-offset: 3px; }
+    .home-price-card ul { display: grid; gap: 8px; margin-bottom: 22px; }
+    .home-price-card li { display: flex; justify-content: space-between; gap: 12px; font-size: 0.95rem; color: var(--text-muted); }
+    .home-price-card li b { flex: none; font-weight: 600; color: var(--text-main); font-variant-numeric: tabular-nums; }
+    .home-price-card__more { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; font-weight: 500; color: var(--accent-sage); }
+    .home-prices__all { margin-top: 40px; text-align: center; }
+
+    /* врачи */
+    .home-team { background-color: var(--bg-cream); }
+    .home-team__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+    .home-doc {
+      display: grid; grid-template-columns: 150px minmax(0, 1fr); grid-template-areas: "photo head" "photo text"; grid-template-rows: auto 1fr;
+      column-gap: 28px; padding: 24px; background-color: var(--bg-white); border: 1px solid var(--border-color); border-radius: 14px;
+    }
+    .home-doc img { grid-area: photo; width: 150px; aspect-ratio: 4 / 5; object-fit: cover; }
+    .home-doc__head { grid-area: head; padding-top: 8px; }
+    .home-doc h3 { font-family: var(--font-head); font-size: 1.9rem; line-height: 1.1; margin-bottom: 8px; }
+    .home-doc__role { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-sage); margin-bottom: 14px; }
+    .home-doc__text { grid-area: text; color: var(--text-muted); }
+
+    /* онлайн-консультация: зелёная полоса */
+    .home-consult { background-color: var(--accent-sage); color: #fff; }
+    .home-consult .section-title { color: #fff; }
+    .home-consult .home-lead { color: rgba(255, 255, 255, 0.9); font-weight: 400; margin-bottom: 24px; }
+    .home-consult__photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18); }
+    .home-consult__price { font-family: var(--font-head); font-size: 2.6rem; line-height: 1; margin-bottom: 28px; }
+    .home-consult__price span { font-family: var(--font-body); font-size: 1rem; opacity: 0.85; }
+    .home-consult .btn-primary { background-color: var(--bg-cream); border-color: var(--bg-cream); color: var(--text-main); }
+    .home-consult .btn-primary:hover { background-color: #fff; border-color: #fff; color: var(--text-main); }
+    .home-consult .btn-secondary { color: #fff; border-color: rgba(255, 255, 255, 0.7); }
+    .home-consult .btn-secondary:hover { background-color: rgba(255, 255, 255, 0.12); border-color: #fff; }
+    .home-consult a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    .home-consult__note { margin-top: 24px; max-width: 520px; font-size: 0.92rem; color: rgba(255, 255, 255, 0.88); }
+
+    /* как нас найти */
+    .home-visit { background-color: var(--bg-white); }
+    .home-facts { display: grid; gap: 22px; margin-bottom: 36px; }
+    .home-facts dt {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 4px;
+      font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-sage);
+    }
+    .home-facts dt i { font-size: 1.1rem; }
+    .home-facts dd { font-size: 1.15rem; line-height: 1.5; }
+    .home-facts dd a { font-weight: 500; text-decoration: underline; text-decoration-color: var(--border-color); text-underline-offset: 4px; }
+    .home-facts dd a:hover { text-decoration-color: var(--text-main); }
+    .home-visit__photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; box-shadow: 0 10px 30px rgba(42, 29, 20, 0.08); }
+    .home-visit__photo figcaption { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 0.92rem; color: var(--text-muted); }
+
+    @media (max-width: 1100px) {
+      .home-prices__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 900px) {
+      .home-split { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+      .home-team__grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .home-about, .home-prices, .home-team, .home-consult, .home-visit { padding: 72px 0; }
+      .home-head { margin-bottom: 32px; }
+      .home-search { width: 100%; }
+      .home-prices__grid { grid-template-columns: minmax(0, 1fr); }
+      .home-price-card { padding: 20px; }
+      .home-price-card__head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+      .home-price-card__head i { margin-bottom: 0; flex: none; }
+      .home-price-card h3 { margin-bottom: 0; }
+      .home-price-card ul { margin-bottom: 16px; }
+      .home-doc { grid-template-columns: 96px minmax(0, 1fr); grid-template-areas: "photo head" "text text"; column-gap: 18px; padding: 20px; }
+      .home-doc img { width: 96px; }
+      .home-doc h3 { font-size: 1.6rem; }
+      .home-doc__role { margin-bottom: 0; }
+      .home-doc__text { margin-top: 16px; }
+      .home-consult__price { font-size: 2.2rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .home-price-card:hover { transform: none; }
+    }
+    /* очень узкий телефон (320 px): фамилия не помещается рядом с фото — фото над именем */
+    @media (max-width: 420px) {
+      .home-doc { grid-template-columns: minmax(0, 1fr); grid-template-areas: "photo" "head" "text"; }
+      .home-doc img { margin-bottom: 14px; }
+    }
+  </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Pereiti prie turinio</a>
 
 <nav>
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo">Vet Pelėda</a>
+    <a href="index.html" class="nav-logo" translate="no"><img src="img/peleda-logo.svg" alt="" width="36" height="36" class="nav-logo__mark">Vet Pelėda</a>
     <button class="nav-toggle" aria-label="Meniu">
       <span></span><span></span><span></span>
     </button>
@@ -36,51 +215,220 @@
   </div>
 </nav>
 
-<section>
-  <div class="container grid-2">
-    <div>
+<main id="main">
+
+<!-- Первый экран: фото на весь фон, текст поверх (как на birchweb.lt), 06.12.2026. Фото — фотосессия клиники. -->
+<section class="hero-cover" aria-labelledby="hero-title">
+  <div class="hero-cover__media">
+    <img src="img/gydytojos-su-sunimis-1600.webp"
+         srcset="img/gydytojos-su-sunimis-960.webp 960w, img/gydytojos-su-sunimis-1200.webp 1200w, img/gydytojos-su-sunimis-1600.webp 1600w, img/gydytojos-su-sunimis-2400.webp 2400w"
+         sizes="(min-width: 1000px) and (min-aspect-ratio: 4/3) calc(133vh - 90px), (max-aspect-ratio: 1/1) 133vw, 100vw"
+         width="2400" height="1800" fetchpriority="high"
+         alt="Gydytojos Karina Liminovič ir Natalja Komarovskaja su dviem mopsais ir dviem dideliais šunimis">
+  </div>
+  <div class="container">
+    <div class="hero-cover__text">
       <div class="label">Moderni veterinarija</div>
-      <h1 class="page-title">Išskirtinis dėmesys jūsų augintiniui.</h1>
+      <h1 class="page-title" id="hero-title">Išskirtinis dėmesys jūsų augintiniui.</h1>
       <p class="subtitle">Aukščiausio lygio medicininė priežiūra, moderni diagnostika ir rami aplinka be streso.</p>
-      <div style="display: flex; gap: 16px;">
+      <div class="hero-buttons">
         <a href="tel:+37060798800" class="btn-primary">Paskambinti</a>
         <a href="paslaugos.html" class="btn-secondary">Mūsų paslaugos</a>
       </div>
     </div>
-    <!-- Место для фото Hero -->
-    <img src="./photo_2026-08-03_14-29-23.jpg" alt="Klinikos pacientai" style="box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
   </div>
 </section>
 
 <section style="background-color: var(--bg-white);">
   <div class="container grid-3">
-    <div>
-      <i class="ph ph-heartbeat" style="font-size: 2.5rem; color: var(--accent-sage); margin-bottom: 20px;"></i>
-      <h3 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 12px;">Rūpestis</h3>
+    <div class="feature">
+      <img class="photo-4x3" src="img/gydytoja-su-mopsu-800.webp" srcset="img/gydytoja-su-mopsu-400.webp 400w, img/gydytoja-su-mopsu-600.webp 600w, img/gydytoja-su-mopsu-800.webp 800w, img/gydytoja-su-mopsu-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 347px" width="800" height="600" loading="lazy" alt="Gydytoja Natalja Komarovskaja su mopsu">
+      <h2 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 12px;">Rūpestis</h2>
       <p style="color: var(--text-muted);">Kiekvienas vizitas pritaikytas jūsų gyvūno poreikiams, užtikrinant ramybę ir komfortą.</p>
     </div>
-    <div>
-      <i class="ph ph-microscope" style="font-size: 2.5rem; color: var(--accent-sage); margin-bottom: 20px;"></i>
-      <h3 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 12px;">Diagnostika</h3>
+    <div class="feature">
+      <img class="photo-4x3" src="img/tyrimai-800.webp" srcset="img/tyrimai-400.webp 400w, img/tyrimai-600.webp 600w, img/tyrimai-800.webp 800w, img/tyrimai-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 347px" width="800" height="600" loading="lazy" alt="Gydytoja prie tyrimų analizatoriaus">
+      <h2 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 12px;">Diagnostika</h2>
       <p style="color: var(--text-muted);">Naudojame pažangią įrangą tiksliam ir greitam ligų nustatymui.</p>
     </div>
-    <div>
-      <i class="ph ph-stethoscope" style="font-size: 2.5rem; color: var(--accent-sage); margin-bottom: 20px;"></i>
-      <h3 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 12px;">Ekspertai</h3>
+    <div class="feature">
+      <img class="photo-4x3" src="img/gydytoja-su-lupa-800.webp" srcset="img/gydytoja-su-lupa-400.webp 400w, img/gydytoja-su-lupa-600.webp 600w, img/gydytoja-su-lupa-800.webp 800w, img/gydytoja-su-lupa-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 347px" width="800" height="600" loading="lazy" alt="Gydytoja Natalja Komarovskaja atidžiai apžiūri šunį">
+      <h2 style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 12px;">Ekspertai</h2>
       <p style="color: var(--text-muted);">Mūsų komanda nuolat tobulina žinias, kad suteiktų geriausią įmanomą gydymą.</p>
     </div>
   </div>
 </section>
 
+<!-- Новые блоки главной (06.12.2026): о клинике, цены, врачи, консультация, как нас найти. Тексты и цены — с других страниц сайта;
+     если в paslaugos.html поменяются цены, их нужно поменять и здесь, в блоке «Skaidrios kainos». -->
+<section class="home-about" aria-labelledby="home-about-title">
+  <div class="container home-split">
+    <div class="home-collage">
+      <img class="home-collage__tall" src="img/gydytoja-prie-mikroskopo-600.webp" srcset="img/gydytoja-prie-mikroskopo-600.webp 600w, img/gydytoja-prie-mikroskopo-900.webp 900w" sizes="(max-width: 900px) calc(50vw - 48px), 260px" width="600" height="800" loading="lazy" alt="Gydytoja prie mikroskopo klinikos laboratorijoje">
+      <img src="img/laimingas-suo-600.webp" srcset="img/laimingas-suo-600.webp 600w, img/laimingas-suo-900.webp 900w" sizes="(max-width: 900px) calc(50vw - 48px), 260px" width="600" height="450" loading="lazy" alt="Linksmas juodas šuo ant apžiūros stalo">
+      <img src="img/baltas-pudelis-600.webp" srcset="img/baltas-pudelis-600.webp 600w, img/baltas-pudelis-900.webp 900w" sizes="(max-width: 900px) calc(50vw - 48px), 260px" width="600" height="450" loading="lazy" alt="Baltas pudelis klinikoje">
+    </div>
+    <div>
+      <div class="label">Apie mus</div>
+      <h2 class="section-title" id="home-about-title">Sukurta iš meilės gyvūnams.</h2>
+      <p class="home-lead">Klinika, kurioje susijungia ilgametė patirtis, profesionalumas ir jaukumas, primenantis namus.</p>
+      <ul class="home-values">
+        <li><i class="ph ph-handshake" aria-hidden="true"></i><div><strong>Skaidrumas</strong><span>Visada aiškiai aptariame gydymo planą ir kainas.</span></div></li>
+        <li><i class="ph ph-heart" aria-hidden="true"></i><div><strong>Empatija</strong><span>Dirbame taip, kad gyvūnas jaustų minimalų stresą.</span></div></li>
+        <li><i class="ph ph-seal-check" aria-hidden="true"></i><div><strong>Kokybė</strong><span>Naudojame tik sertifikuotus preparatus ir modernią įrangą.</span></div></li>
+      </ul>
+      <a href="apie-mus.html" class="btn-secondary">Daugiau apie mus <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="home-prices" aria-labelledby="home-prices-title">
+  <div class="container">
+    <div class="home-head">
+      <div>
+        <div class="label">Paslaugos ir kainos</div>
+        <h2 class="section-title" id="home-prices-title">Skaidrios kainos.</h2>
+        <p class="home-lead">Profesionalumas ir rūpestis kiekviename žingsnyje.</p>
+      </div>
+      <form class="home-search" action="paslaugos.html" method="get" role="search">
+        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+        <label class="visually-hidden" for="homeSearch">Ieškoti paslaugos</label>
+        <input id="homeSearch" name="q" type="search" placeholder="Ieškoti paslaugos…" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button type="submit">Ieškoti</button>
+      </form>
+    </div>
+    <div class="home-prices__grid">
+      <article class="home-price-card">
+        <div class="home-price-card__head">
+          <i class="ph ph-stethoscope" aria-hidden="true"></i>
+          <h3><a href="paslaugos.html?grupe=bendrosios">Bendrosios paslaugos</a></h3>
+        </div>
+        <ul>
+          <li><span>Gyvūnų apžiūra</span><b>30 €</b></li>
+          <li><span>Pakartotinė apžiūra</span><b>20 €</b></li>
+          <li><span>Iškvietimas į namus</span><b>50 €</b></li>
+        </ul>
+        <span class="home-price-card__more" aria-hidden="true">Visos kainos <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+      </article>
+      <article class="home-price-card">
+        <div class="home-price-card__head">
+          <i class="ph ph-syringe" aria-hidden="true"></i>
+          <h3><a href="paslaugos.html?grupe=proceduros">Procedūros</a></h3>
+        </div>
+        <ul>
+          <li><span>Vakcinacija</span><b>nuo 25 €</b></li>
+          <li><span>Nagų kirpimas</span><b>nuo 10 €</b></li>
+          <li><span>Giluminis ausų valymas</span><b>20 €</b></li>
+        </ul>
+        <span class="home-price-card__more" aria-hidden="true">Visos kainos <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+      </article>
+      <article class="home-price-card">
+        <div class="home-price-card__head">
+          <i class="ph ph-paw-print" aria-hidden="true"></i>
+          <h3><a href="paslaugos.html?grupe=kastracija">Gyvūnų kastracija</a></h3>
+        </div>
+        <ul>
+          <li><span>Katinas</span><b>70 €</b></li>
+          <li><span>Katė</span><b>nuo 90 €</b></li>
+          <li><span>Šunys</span><b>nuo 100 €</b></li>
+        </ul>
+        <span class="home-price-card__more" aria-hidden="true">Visos kainos <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+      </article>
+      <article class="home-price-card">
+        <div class="home-price-card__head">
+          <i class="ph ph-tooth" aria-hidden="true"></i>
+          <h3><a href="paslaugos.html?grupe=burnos">Burnos higiena</a></h3>
+        </div>
+        <ul>
+          <li><span>Dantų valymas</span><b>85 €</b></li>
+          <li><span>Dantų traukimas</span><b>nuo 12 €</b></li>
+          <li><span>Apdirbimas lazeriu</span><b>15 €</b></li>
+        </ul>
+        <span class="home-price-card__more" aria-hidden="true">Visos kainos <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+      </article>
+    </div>
+    <p class="home-prices__all"><a href="paslaugos.html" class="btn-primary">Visas kainoraštis <i class="ph ph-arrow-right" aria-hidden="true"></i></a></p>
+  </div>
+</section>
+
+<section class="home-team" aria-labelledby="home-team-title">
+  <div class="container">
+    <div class="home-head">
+      <div>
+        <div class="label">Komanda</div>
+        <h2 class="section-title" id="home-team-title">Žmonės, kuriems rūpi.</h2>
+      </div>
+      <a href="komanda.html" class="btn-secondary">Visa komanda <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="home-team__grid">
+      <article class="home-doc">
+        <img src="img/natalja-komarovskaja-portretas-300.webp" srcset="img/natalja-komarovskaja-portretas-300.webp 300w, img/natalja-komarovskaja-portretas-600.webp 600w" sizes="(max-width: 600px) 96px, 150px" width="300" height="375" loading="lazy" alt="Natalja Komarovskaja">
+        <div class="home-doc__head">
+          <h3>Natalja Komarovskaja</h3>
+          <p class="home-doc__role">Klinikos vadovė</p>
+        </div>
+        <p class="home-doc__text">Vidaus ligų terapija, bendroji chirurgija, oftalmologija. Patirtis pagalboje gimdymo metu ir dirbtiniame apvaisinime.</p>
+      </article>
+      <article class="home-doc">
+        <img src="img/karina-liminovic-portretas-300.webp" srcset="img/karina-liminovic-portretas-300.webp 300w, img/karina-liminovic-portretas-600.webp 600w" sizes="(max-width: 600px) 96px, 150px" width="300" height="375" loading="lazy" alt="Karina Liminovič">
+        <div class="home-doc__head">
+          <h3>Karina Liminovič</h3>
+          <p class="home-doc__role">Vyriausioji gydytoja</p>
+        </div>
+        <p class="home-doc__text">Gilios žinios kardiologijos, vidaus ligų srityse ir dermatologijoje. Išskirtinis kruopštumas ir empatija.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="home-consult" aria-labelledby="home-consult-title">
+  <div class="container home-split">
+    <img class="home-consult__photo" src="img/registratura-800.webp" srcset="img/registratura-800.webp 800w, img/registratura-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 520px" width="800" height="600" loading="lazy" alt="Klinikos registratūra: administratorė prie kompiuterio ir gydytoja">
+    <div>
+      <h2 class="section-title" id="home-consult-title">Nuotolinė konsultacija</h2>
+      <p class="home-lead">Profesionalus veterinarijos gydytojo patarimas paprastu telefono skambučiu. Greitas atsakymas į jums rūpimus klausimus neišeinant iš namų.</p>
+      <p class="home-consult__price">20 € <span>/ iki 30 min.</span></p>
+      <div class="hero-buttons">
+        <a href="konsultacijos.html" class="btn-primary">Užsakyti konsultaciją</a>
+        <a href="tel:+37060798800" class="btn-secondary"><i class="ph ph-phone" aria-hidden="true"></i>+370 607 98800</a>
+      </div>
+      <p class="home-consult__note">Bendrais klausimais (vizito laikas, kainos) administratorė konsultuoja nemokamai. Nuotolinė konsultacija nepakeičia fizinio vizito klinikoje.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home-visit" aria-labelledby="home-visit-title">
+  <div class="container home-split">
+    <div>
+      <h2 class="section-title" id="home-visit-title">Laukiame jūsų Juodšiliuose.</h2>
+      <dl class="home-facts">
+        <div><dt><i class="ph ph-map-pin" aria-hidden="true"></i>Adresas</dt><dd>A. Mickevičiaus g. 41,<br>Juodšiliai, 14103 Vilniaus r.</dd></div>
+        <div><dt><i class="ph ph-clock" aria-hidden="true"></i>Darbo laikas</dt><dd>Pirmadienis – Penktadienis:<br>8:30 – 18:00</dd></div>
+        <div><dt><i class="ph ph-phone" aria-hidden="true"></i>Telefonas</dt><dd><a href="tel:+37060798800">+370 607 98800</a></dd></div>
+      </dl>
+      <div class="hero-buttons">
+        <a href="tel:+37060798800" class="btn-primary">Paskambinti</a>
+        <a href="kontaktai.html" class="btn-secondary">Kaip atvykti <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <figure class="home-visit__photo">
+      <img src="img/klinika-is-lauko-800.webp" srcset="img/klinika-is-lauko-800.webp 800w, img/klinika-is-lauko-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 80px), 520px" width="800" height="533" loading="lazy" alt="Klinikos pastatas ir vartai A. Mickevičiaus g. 41, Juodšiliuose">
+      <figcaption><i class="ph ph-map-pin" aria-hidden="true"></i>Mus atpažinsite iš pelėdos prie vartų.</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 16px;">Vet Pelėda</div>
-        <p style="opacity: 0.6; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
+        <div class="footer-brand" translate="no"><img src="img/peleda-logo.svg" alt="" width="44" height="44" loading="lazy">Vet Pelėda</div>
+        <p style="opacity: 0.85; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
       </div>
       <div class="footer-col">
-        <h4>Navigacija</h4>
+        <h2>Navigacija</h2>
         <ul>
           <li><a href="apie-mus.html">Apie mus</a></li>
           <li><a href="paslaugos.html">Paslaugos</a></li>
@@ -88,7 +436,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Kontaktai</h4>
+        <h2>Kontaktai</h2>
         <ul>
           <li><a href="tel:+37060798800">+370 607 98800</a></li>
           <li>A. Mickevičiaus g. 41</li>
@@ -97,10 +445,11 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Veterinarijos klinikos „Vet Pelėda“ paslaugas teikia <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
+      <p>Veterinarijos paslaugas teikia <strong>Natalja Komarovskaja</strong> pagal individualios veiklos pažymą Nr.&nbsp;42484, veiklos adresas: A.&nbsp;Mickevičiaus g.&nbsp;41, Juodšiliai, 14103 Vilniaus r., tel.&nbsp;<a href="tel:+37060798800" style="white-space: nowrap;">+370 607 98800</a>.</p>
+      <p>Naminių gyvūnų pašarus parduoda <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
       <p><strong>Vartotojų ginčų sprendimas.</strong> Ginčai dėl sutarties netinkamo vykdymo ar nevykdymo ne teisme nagrinėjami Lietuvos Respublikos vartotojų teisių apsaugos įstatymo nustatyta tvarka Valstybinėje vartotojų teisių apsaugos tarnyboje, adresu A.&nbsp;Goštauto g.&nbsp;12, 01108&nbsp;Vilnius, el.&nbsp;p.&nbsp;<a href="mailto:tarnyba@vvtat.lt">tarnyba@vvtat.lt</a>, tel.&nbsp;<a href="tel:+37052626760" style="white-space: nowrap;">+370 5 262 6760</a>, interneto svetainė <a href="https://vvtat.lrv.lt" target="_blank" rel="noopener noreferrer">https://vvtat.lrv.lt</a>.</p>
     </div>
-    <div class="footer-bottom">© 2026 UAB Vetpeleda. Visos teisės saugomos.</div>
+    <div class="footer-bottom">© 2026 <span translate="no">Vet Pelėda</span>. Visos teisės saugomos.</div>
   </div>
 </footer>
 <!-- МОДАЛЬНЫЙ ВИДЖЕТ КОНСУЛЬТАЦИЙ -->

@@ -6,8 +6,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nuotolinė konsultacija – Vet Pelėda</title>
+  <meta name="description" content="Profesionalus veterinarijos gydytojo patarimas paprastu telefono skambučiu. Greitas atsakymas į jums rūpimus klausimus neišeinant iš namų." />
+  <link rel="canonical" href="https://vetpeleda.lt/konsultacijos.html" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Значки Phosphor 2.1.2, только обычное начертание; integrity не даст подменить файл (06.12.2026) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" integrity="sha384-6p9AefaqUhEVheRlj1mpAkbngHXy9mbYMrIdcIt4Jlc9lOLIablJq3bBsLOjGwZ7" crossorigin="anonymous" /></noscript>
   <link rel="stylesheet" href="style.css" />
   
   <style>
@@ -116,10 +120,11 @@
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Pereiti prie turinio</a>
 
 <nav>
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo">Vet Pelėda</a>
+    <a href="index.html" class="nav-logo" translate="no"><img src="img/peleda-logo.svg" alt="" width="36" height="36" class="nav-logo__mark">Vet Pelėda</a>
     <button class="nav-toggle" aria-label="Meniu">
       <span></span><span></span><span></span>
     </button>
@@ -138,6 +143,8 @@
     </ul>
   </div>
 </nav>
+
+<main id="main">
 
 <section>
   <div class="container">
@@ -185,7 +192,7 @@
         <div class="doctor-card">
           <div class="label" style="justify-content: center;">Klinikos vadovė</div>
           <div class="avatar-wrapper">
-            <img src="./photo_2026-08-03_14-29-09.jpg" alt="Natalja Komarovskaja">
+            <img src="img/natalja-komarovskaja-320.webp" srcset="img/natalja-komarovskaja-320.webp 320w, img/natalja-komarovskaja-600.webp 600w" sizes="110px" width="320" height="480" loading="lazy" alt="Natalja Komarovskaja">
           </div>
           <div class="doc-name">Natalja Komarovskaja</div>
           <p>Vidaus ligų terapija, oftalmologija, reprodukcija. Išsamus atvejo aptarimas ir rekomendacijos telefonu.</p>
@@ -197,7 +204,7 @@
         <div class="doctor-card">
           <div class="label" style="justify-content: center;">Vyriausioji gydytoja</div>
           <div class="avatar-wrapper">
-            <img src="./photo_2026-08-03_14-29-13.jpg" alt="Karina Liminovič">
+            <img src="img/karina-liminovic-320.webp" srcset="img/karina-liminovic-320.webp 320w, img/karina-liminovic-600.webp 600w" sizes="110px" width="320" height="480" loading="lazy" alt="Karina Liminovič">
           </div>
           <div class="doc-name">Karina Liminovič</div>
           <p>Kardiologija, dermatologija, vidaus ligos. Atsakymai į klausimus ir tolesnio gydymo plano aptarimas.</p>
@@ -229,15 +236,17 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="font-family: var(--font-head); font-size: 2rem; margin-bottom: 16px;">Vet Pelėda</div>
-        <p style="opacity: 0.6; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
+        <div class="footer-brand" translate="no"><img src="img/peleda-logo.svg" alt="" width="44" height="44" loading="lazy">Vet Pelėda</div>
+        <p style="opacity: 0.85; max-width: 300px;">Profesionali veterinarijos klinika Juodšiliuose.</p>
       </div>
       <div class="footer-col">
-        <h4>Navigacija</h4>
+        <h2>Navigacija</h2>
         <ul>
           <li><a href="apie-mus.html">Apie mus</a></li>
           <li><a href="paslaugos.html">Paslaugos</a></li>
@@ -245,7 +254,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Kontaktai</h4>
+        <h2>Kontaktai</h2>
         <ul>
           <li><a href="tel:+37060798800">+370 607 98800</a></li>
           <li>A. Mickevičiaus g. 41</li>
@@ -254,10 +263,11 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Veterinarijos klinikos „Vet Pelėda“ paslaugas teikia <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
+      <p>Veterinarijos paslaugas teikia <strong>Natalja Komarovskaja</strong> pagal individualios veiklos pažymą Nr.&nbsp;42484, veiklos adresas: A.&nbsp;Mickevičiaus g.&nbsp;41, Juodšiliai, 14103 Vilniaus r., tel.&nbsp;<a href="tel:+37060798800" style="white-space: nowrap;">+370 607 98800</a>.</p>
+      <p>Naminių gyvūnų pašarus parduoda <strong>UAB Vetpeleda</strong>, įmonės kodas 307533018, buveinės adresas: Zarasų r.&nbsp;sav., Turmanto sen., Stačiūnų k.&nbsp;17, <span style="white-space: nowrap;">LT-32208</span>. Duomenys kaupiami ir saugomi Juridinių asmenų registre.</p>
       <p><strong>Vartotojų ginčų sprendimas.</strong> Ginčai dėl sutarties netinkamo vykdymo ar nevykdymo ne teisme nagrinėjami Lietuvos Respublikos vartotojų teisių apsaugos įstatymo nustatyta tvarka Valstybinėje vartotojų teisių apsaugos tarnyboje, adresu A.&nbsp;Goštauto g.&nbsp;12, 01108&nbsp;Vilnius, el.&nbsp;p.&nbsp;<a href="mailto:tarnyba@vvtat.lt">tarnyba@vvtat.lt</a>, tel.&nbsp;<a href="tel:+37052626760" style="white-space: nowrap;">+370 5 262 6760</a>, interneto svetainė <a href="https://vvtat.lrv.lt" target="_blank" rel="noopener noreferrer">https://vvtat.lrv.lt</a>.</p>
     </div>
-    <div class="footer-bottom">© 2026 UAB Vetpeleda. Visos teisės saugomos.</div>
+    <div class="footer-bottom">© 2026 <span translate="no">Vet Pelėda</span>. Visos teisės saugomos.</div>
   </div>
 </footer>
 
